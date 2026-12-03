@@ -1,4 +1,4 @@
-// Fih3 Copyright (C) 2026 [Rostik Katayev] - Licensed under GPL-3.0
+// Fih3 Copyright (C) 2026 [ange1icide] - Licensed under GPL-3.0
 
 /*
 ========================================================
@@ -1459,7 +1459,7 @@ int main() {
     std::cout << "          ║     _MM_ _MM__MM_  _MM_     ║\n";
     std::cout << "          ║                             ║\n";
     std::cout << "          ╚═════════════════════════════╝\n\n";
-    std::cout << "           fih³ v0.1 - by Rostik Katayev\n";
+    std::cout << "           fih³ v0.1 - by ange1icide\n";
 
     board.printBoard();
 
