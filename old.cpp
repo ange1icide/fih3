@@ -6,7 +6,7 @@
 ========================================================
 |      Fih³ is a third re-write of the fih engine      |
 |                                                      |
-|      Author : Rosik Katayev                          |
+|      Author : Ange1icide                             |
 |      Date   : 4/12/2026                              |
 ========================================================
 |             C O M P I L E  C O M M A N D             |
